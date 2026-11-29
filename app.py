@@ -788,8 +788,8 @@ with tab1:
         template="plotly_white",
         font=dict(family="Inter, sans-serif"),
         xaxis=dict(title='Promotional Discount Depth (%)', gridcolor='#F1F5F9'),
-        yaxis=dict(title='Revenue Index (Volume)', titlefont=dict(color='#2563EB'), tickfont=dict(color='#2563EB'), gridcolor='#F1F5F9'),
-        yaxis2=dict(title='Estimated Net Profit (₹)', titlefont=dict(color='#059669'), tickfont=dict(color='#059669'), overlaying='y', side='right'),
+        yaxis=dict(title=dict(text='Revenue Index (Volume)', font=dict(color='#2563EB')), tickfont=dict(color='#2563EB'), gridcolor='#F1F5F9'),
+        yaxis2=dict(title=dict(text='Estimated Net Profit (₹)', font=dict(color='#059669')), tickfont=dict(color='#059669'), overlaying='y', side='right'),
         legend=dict(orientation='h', y=1.12, x=0),
         height=400,
         margin=dict(l=40, r=40, t=20, b=40)
