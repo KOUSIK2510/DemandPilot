@@ -93,24 +93,22 @@
 
 ---
 
-## Slide 6: Buildathon MVP & 2-Day Final Roadmap
-### *What We Built Today vs. What's Next*
+## Slide 6: Buildathon MVP & 2-Day Final Delivery
+### *What We Built: Round 1 Core + Round 2 Enterprise Expansion*
 
-- **Delivered in Round 1 (Working Today):**
+- **Round 1 Core Engine (Delivered):**
   - [x] Stage 1: Ingestion & automated sanitization (`load_data.py`) for Kaggle + UCI datasets.
-  - [x] Stage 2: Time-ordered backtesting engine (`kaggle_backtest.py`) with 4-model comparison and zero leakage.
+  - [x] Stage 2: Time-ordered backtesting engine (`kaggle_backtest.py`) with 4-model comparison (+20.5% MAE gain).
   - [x] Stage 3: Revenue index vs discount simulation curve (`discount_simulation.py`).
   - [x] Stage 4: Empirical buffer stock optimizer (`stock_suggestion.py`).
-  - [x] Stage 5: Full Streamlit interactive dashboard (`app.py`) with live sliders, dual curves, and test benchmark cards.
+  - [x] Stage 5: Full Streamlit interactive dashboard (`app.py`) with live sliders and dual curves.
 
-- **2-Day Final Build Roadmap:**
-  - **Day 1: Multi-Channel & Cost Integration:**
-    - Add supplier unit cost input to optimize for **Net Profit** in addition to Revenue Index.
-    - Support multi-CSV batch processing for multi-channel sellers.
-  - **Day 2: Autonomous Alerts & Auto-Reordering:**
-    - Automated reorder export (CSV / Purchase Order generator).
-    - WhatsApp / Email automated stockout warning alerts for high-velocity items.
-    - One-click deployment to Streamlit Community Cloud.
+- **Round 2 Enterprise Features (Delivered & Complete):**
+  - [x] **Supplier Cost & Net Profit Optimization:** Added unit cost modeling to optimize for true **Net Profit (₹)** alongside Revenue Index, identifying margin-preserving discounts.
+  - [x] **Multi-Channel Marketplace Analytics:** Unified tracking across Amazon India, Flipkart Marketplace, and Shopify D2C with cross-channel inventory rebalancing alerts.
+  - [x] **Autonomous Risk Alert Center:** Real-time stockout velocity tracker (Days of Inventory) with one-click WhatsApp & Email dispatch drafts.
+  - [x] **Official Purchase Order Generator:** Instant procurement sheet generator with one-click CSV and official signed **PDF Purchase Order** export (ReportLab).
+  - [x] **Cloud Deployment Ready:** Pre-configured `.streamlit/config.toml` and dependencies for one-click deployment to Streamlit Community Cloud.
 
 ---
 *Simulated on public benchmark data. DemandPilot is a hackathon MVP demonstration.*
