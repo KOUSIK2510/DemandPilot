@@ -107,8 +107,8 @@ st.markdown("""
 
     /* System Status Ribbon */
     .status-ribbon {
-        background: #F8FAFC;
-        border: 1px solid #E2E8F0;
+        background: #151D2E;
+        border: 1px solid #233044;
         border-radius: 10px;
         padding: 10px 18px;
         margin-bottom: 22px;
@@ -116,42 +116,42 @@ st.markdown("""
         justify-content: space-between;
         align-items: center;
         font-size: 12px;
-        color: #475569;
+        color: #94A3B8;
     }
     .status-ribbon span strong {
-        color: #0F172A;
+        color: #F8FAFC;
     }
 
     /* Executive KPI Cards */
     .kpi-card {
-        background: #FFFFFF;
+        background: #151D2E;
         border-radius: 14px;
         padding: 20px 22px;
-        border: 1px solid #E2E8F0;
-        box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+        border: 1px solid #233044;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
         position: relative;
         overflow: hidden;
         transition: transform 0.18s ease, box-shadow 0.18s ease;
     }
     .kpi-card:hover {
         transform: translateY(-2px);
-        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
     }
     .kpi-accent-blue {
-        border-top: 4px solid #2563EB;
+        border-top: 4px solid #3B82F6;
     }
     .kpi-accent-green {
-        border-top: 4px solid #059669;
+        border-top: 4px solid #10B981;
     }
     .kpi-accent-amber {
-        border-top: 4px solid #D97706;
+        border-top: 4px solid #F59E0B;
     }
     .kpi-title {
         font-size: 11.5px;
         font-weight: 700;
         text-transform: uppercase;
         letter-spacing: 0.6px;
-        color: #64748B;
+        color: #94A3B8;
         margin-bottom: 8px;
         display: flex;
         align-items: center;
@@ -160,13 +160,13 @@ st.markdown("""
     .kpi-value {
         font-size: 26px;
         font-weight: 800;
-        color: #0F172A;
+        color: #FFFFFF;
         letter-spacing: -0.6px;
         line-height: 1.15;
     }
     .kpi-sub {
         font-size: 12px;
-        color: #64748B;
+        color: #94A3B8;
         margin-top: 8px;
         display: flex;
         align-items: center;
@@ -174,45 +174,48 @@ st.markdown("""
         gap: 6px;
     }
     .tag-positive {
-        color: #059669;
+        color: #34D399;
         font-weight: 600;
-        background: #ECFDF5;
+        background: rgba(16, 185, 129, 0.15);
         padding: 2px 8px;
         border-radius: 6px;
         font-size: 11px;
+        border: 1px solid rgba(52, 211, 153, 0.3);
     }
     .tag-neutral {
-        color: #475569;
+        color: #CBD5E1;
         font-weight: 500;
-        background: #F1F5F9;
+        background: rgba(148, 163, 184, 0.15);
         padding: 2px 8px;
         border-radius: 6px;
         font-size: 11px;
+        border: 1px solid rgba(148, 163, 184, 0.25);
     }
     .tag-alert {
-        color: #DC2626;
+        color: #F87171;
         font-weight: 600;
-        background: #FEF2F2;
+        background: rgba(239, 68, 68, 0.15);
         padding: 2px 8px;
         border-radius: 6px;
         font-size: 11px;
+        border: 1px solid rgba(239, 68, 68, 0.3);
     }
     
     /* Strategic Recommendation Box */
     .rec-box {
-        background: #F8FAFC;
-        border-left: 4px solid #2563EB;
+        background: #151D2E;
+        border-left: 4px solid #3B82F6;
         padding: 18px 22px;
         border-radius: 0 12px 12px 0;
         margin: 18px 0;
-        border-top: 1px solid #E2E8F0;
-        border-right: 1px solid #E2E8F0;
-        border-bottom: 1px solid #E2E8F0;
+        border-top: 1px solid #233044;
+        border-right: 1px solid #233044;
+        border-bottom: 1px solid #233044;
     }
     .rec-title {
         font-size: 12.5px;
         font-weight: 800;
-        color: #1E293B;
+        color: #60A5FA;
         text-transform: uppercase;
         letter-spacing: 0.6px;
         display: flex;
@@ -221,7 +224,7 @@ st.markdown("""
     }
     .rec-body {
         font-size: 14.5px;
-        color: #334155;
+        color: #E2E8F0;
         margin-top: 6px;
         line-height: 1.55;
     }
@@ -229,7 +232,7 @@ st.markdown("""
     /* Refined Tab Navigation */
     .stTabs [data-baseweb="tab-list"] {
         gap: 6px;
-        border-bottom: 2px solid #E2E8F0;
+        border-bottom: 2px solid #233044;
         padding-bottom: 2px;
     }
     .stTabs [data-baseweb="tab"] {
@@ -238,19 +241,19 @@ st.markdown("""
         padding: 8px 18px;
         font-weight: 600;
         font-size: 13.5px;
-        color: #64748B;
+        color: #94A3B8;
         transition: all 0.15s ease;
     }
     .stTabs [aria-selected="true"] {
         background-color: transparent !important;
-        color: #2563EB !important;
-        border-bottom: 2.5px solid #2563EB !important;
+        color: #60A5FA !important;
+        border-bottom: 2.5px solid #3B82F6 !important;
     }
     
     /* Clean Sidebar Styling */
     section[data-testid="stSidebar"] {
-        background-color: #FAFAFC;
-        border-right: 1px solid #E2E8F0;
+        background-color: #111827;
+        border-right: 1px solid #1F2937;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -533,10 +536,10 @@ with st.sidebar:
         if os.path.exists(SAMPLE_CSV):
             df = load_data(SAMPLE_CSV)
             st.markdown("""
-            <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 8px; padding: 10px 12px; margin-bottom: 14px;">
-                <span style="font-size: 10px; font-weight: 700; color: #64748B; text-transform: uppercase;">ACTIVE CATALOG</span><br/>
-                <span style="font-size: 13px; font-weight: 700; color: #0F172A;">Indian E-Commerce Benchmark</span><br/>
-                <span style="font-size: 11px; color: #64748B;">30,600 verified orders · 36 months · INR</span>
+            <div style="background: #151D2E; border: 1px solid #233044; border-radius: 8px; padding: 10px 12px; margin-bottom: 14px;">
+                <span style="font-size: 10px; font-weight: 700; color: #94A3B8; text-transform: uppercase;">ACTIVE CATALOG</span><br/>
+                <span style="font-size: 13px; font-weight: 700; color: #FFFFFF;">Indian E-Commerce Benchmark</span><br/>
+                <span style="font-size: 11px; color: #94A3B8;">30,600 verified orders · 36 months · INR</span>
             </div>
             """, unsafe_allow_html=True)
         else:
@@ -654,21 +657,21 @@ with tab1:
         
         # Dual-threshold comparison card
         st.markdown(f"""
-        <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 12px; padding: 16px 20px; margin-top: 14px;">
+        <div style="background: #151D2E; border: 1px solid #233044; border-radius: 12px; padding: 16px 20px; margin-top: 14px;">
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
-                <div style="border-right: 1px solid #E2E8F0; padding-right: 12px;">
-                    <span style="font-size: 11px; font-weight: 700; color: #2563EB; text-transform: uppercase;">💰 Revenue-Optimal</span><br/>
-                    <span style="font-size: 19px; font-weight: 800; color: #0F172A;">{opt_rev_d:.0f}% Discount</span>
-                    <div style="font-size: 11px; color: #64748B; margin-top: 3px;">Maximizes volume & sales GMV</div>
+                <div style="border-right: 1px solid #233044; padding-right: 12px;">
+                    <span style="font-size: 11px; font-weight: 700; color: #60A5FA; text-transform: uppercase;">💰 Revenue-Optimal</span><br/>
+                    <span style="font-size: 20px; font-weight: 800; color: #FFFFFF;">{opt_rev_d:.0f}% Discount</span>
+                    <div style="font-size: 11px; color: #94A3B8; margin-top: 3px;">Maximizes volume & sales GMV</div>
                 </div>
                 <div>
-                    <span style="font-size: 11px; font-weight: 700; color: #059669; text-transform: uppercase;">📈 Profit-Optimal</span><br/>
-                    <span style="font-size: 19px; font-weight: 800; color: #059669;">{opt_prof_d:.0f}% Discount</span>
-                    <div style="font-size: 11px; color: #059669; margin-top: 3px; font-weight: 600;">Maximizes net margin in ₹</div>
+                    <span style="font-size: 11px; font-weight: 700; color: #34D399; text-transform: uppercase;">📈 Profit-Optimal</span><br/>
+                    <span style="font-size: 20px; font-weight: 800; color: #34D399;">{opt_prof_d:.0f}% Discount</span>
+                    <div style="font-size: 11px; color: #34D399; margin-top: 3px; font-weight: 600;">Maximizes net margin in ₹</div>
                 </div>
             </div>
-            <div style="font-size: 11.5px; color: #64748B; margin-top: 12px; border-top: 1px solid #E2E8F0; padding-top: 8px;">
-                Catalog Base Price: <strong>₹{avg_base_price:,.0f}</strong> · Est. Supplier Cost: <strong>₹{estimated_unit_cost:,.0f}</strong> ({cost_pct}% of base)
+            <div style="font-size: 11.5px; color: #94A3B8; margin-top: 12px; border-top: 1px solid #233044; padding-top: 8px;">
+                Catalog Base Price: <strong style="color: #FFFFFF;">₹{avg_base_price:,.0f}</strong> · Est. Supplier Cost: <strong style="color: #FFFFFF;">₹{estimated_unit_cost:,.0f}</strong> ({cost_pct}% of base)
             </div>
         </div>
         """, unsafe_allow_html=True)
@@ -732,7 +735,7 @@ with tab1:
                 <span>Recommended Reorder (80th% Risk Buffer)</span>
                 <span>🛡️</span>
             </div>
-            <div class="kpi-value" style="color: #0F172A;">{stock_rec_month:,.0f} <span style="font-size: 16px; font-weight: 500; color: #64748B;">units per month</span></div>
+            <div class="kpi-value" style="color: #FFFFFF;">{stock_rec_month:,.0f} <span style="font-size: 16px; font-weight: 500; color: #94A3B8;">units per month</span></div>
             <div class="kpi-sub">
                 <span class="tag-positive">+{(buffers['buf_80']*100):.1f}% empirical buffer</span>
                 <span>Safety Interval: <strong>{stock_lo_month:,.0f} – {stock_hi_month:,.0f}</strong> units/mo</span>
@@ -785,11 +788,13 @@ with tab1:
                        annotation_text=f"Profit Max ({opt_prof_d:.0f}%)", annotation_position='bottom right')
 
     fig_dual.update_layout(
-        template="plotly_white",
-        font=dict(family="Inter, sans-serif"),
-        xaxis=dict(title='Promotional Discount Depth (%)', gridcolor='#F1F5F9'),
-        yaxis=dict(title=dict(text='Revenue Index (Volume)', font=dict(color='#2563EB')), tickfont=dict(color='#2563EB'), gridcolor='#F1F5F9'),
-        yaxis2=dict(title=dict(text='Estimated Net Profit (₹)', font=dict(color='#059669')), tickfont=dict(color='#059669'), overlaying='y', side='right'),
+        template="plotly_dark",
+        paper_bgcolor="rgba(0,0,0,0)",
+        plot_bgcolor="rgba(0,0,0,0)",
+        font=dict(family="Inter, sans-serif", color="#E2E8F0"),
+        xaxis=dict(title='Promotional Discount Depth (%)', gridcolor='#233044'),
+        yaxis=dict(title=dict(text='Revenue Index (Volume)', font=dict(color='#60A5FA')), tickfont=dict(color='#60A5FA'), gridcolor='#233044'),
+        yaxis2=dict(title=dict(text='Estimated Net Profit (₹)', font=dict(color='#34D399')), tickfont=dict(color='#34D399'), overlaying='y', side='right'),
         legend=dict(orientation='h', y=1.12, x=0),
         height=400,
         margin=dict(l=40, r=40, t=20, b=40)
@@ -820,7 +825,7 @@ with tab2:
     fig_forecast.add_trace(go.Scatter(
         x=train_m['period_dt'], y=train_m['actual'],
         mode='lines+markers', name='Actual Historical Demand',
-        line=dict(color='#0F172A', width=2), marker=dict(size=5),
+        line=dict(color='#F8FAFC', width=2), marker=dict(size=5),
         hovertemplate="%{x|%b %Y}<br>Actual: %{y:,.0f} units<extra></extra>"
     ))
     fig_forecast.add_trace(go.Scatter(
@@ -832,24 +837,26 @@ with tab2:
     fig_forecast.add_trace(go.Scatter(
         x=test_m['period_dt'], y=test_m['actual'],
         mode='lines+markers', name='Actual Demand (Unseen Test)',
-        line=dict(color='#2563EB', width=3), marker=dict(size=7),
+        line=dict(color='#60A5FA', width=3), marker=dict(size=7),
         hovertemplate="%{x|%b %Y}<br>Actual: %{y:,.0f} units<extra></extra>"
     ))
     fig_forecast.add_trace(go.Scatter(
         x=test_m['period_dt'], y=test_m['pred'],
         mode='lines+markers', name='Out-of-Sample Forecast',
-        line=dict(color='#059669', dash='dash', width=2), marker=dict(symbol='square', size=6),
+        line=dict(color='#34D399', dash='dash', width=2), marker=dict(symbol='square', size=6),
         hovertemplate="%{x|%b %Y}<br>Forecast: %{y:,.0f} units<extra></extra>"
     ))
     fig_forecast.add_vline(
-        x=TRAIN_END.timestamp() * 1000, line_dash='dash', line_color='#DC2626',
+        x=TRAIN_END.timestamp() * 1000, line_dash='dash', line_color='#F87171',
         annotation_text='Train/Test Cutoff (2025-06-30)', annotation_position='top left'
     )
     fig_forecast.update_layout(
-        template="plotly_white",
-        font=dict(family="Inter, sans-serif"),
-        xaxis=dict(title='Timeline', gridcolor='#F1F5F9'),
-        yaxis=dict(title='Total Monthly Volume (units)', gridcolor='#F1F5F9'),
+        template="plotly_dark",
+        paper_bgcolor="rgba(0,0,0,0)",
+        plot_bgcolor="rgba(0,0,0,0)",
+        font=dict(family="Inter, sans-serif", color="#E2E8F0"),
+        xaxis=dict(title='Timeline', gridcolor='#233044'),
+        yaxis=dict(title='Total Monthly Volume (units)', gridcolor='#233044'),
         legend=dict(orientation='h', y=1.12, x=0),
         height=420,
         margin=dict(l=40, r=40, t=20, b=40)
@@ -953,22 +960,22 @@ with tab4:
     c_alert1, c_alert2 = st.columns(2)
     with c_alert1:
         st.markdown(f"""
-        <div style="background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 12px; padding: 16px 20px;">
-            <div style="font-weight: 800; color: #92400E; font-size: 13px; text-transform: uppercase;">⚠️ High Inventory Pressure Node</div>
-            <div style="font-size: 13.5px; color: #78350F; margin-top: 6px; line-height: 1.5;">
-                <strong>Amazon Hub (North Zone):</strong> High storage pressure detected in <em>Fashion</em>. 
-                Recommended action: Rebalance <strong>60 units</strong> to Shopify D2C fulfillment center to eliminate storage overage penalties.
+        <div style="background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.35); border-radius: 12px; padding: 16px 20px;">
+            <div style="font-weight: 800; color: #FBBF24; font-size: 13px; text-transform: uppercase;">⚠️ High Inventory Pressure Node</div>
+            <div style="font-size: 13.5px; color: #FDE68A; margin-top: 6px; line-height: 1.5;">
+                <strong style="color: #FFFFFF;">Amazon Hub (North Zone):</strong> High storage pressure detected in <em>Fashion</em>. 
+                Recommended action: Rebalance <strong style="color: #FFFFFF;">60 units</strong> to Shopify D2C fulfillment center to eliminate storage overage penalties.
             </div>
         </div>
         """, unsafe_allow_html=True)
         
     with c_alert2:
         st.markdown(f"""
-        <div style="background: #ECFDF5; border: 1px solid #A7F3D0; border-radius: 12px; padding: 16px 20px;">
-            <div style="font-weight: 800; color: #065F46; font-size: 13px; text-transform: uppercase;">✅ Cross-Dock Transfer Approved</div>
-            <div style="font-size: 13.5px; color: #047857; margin-top: 6px; line-height: 1.5;">
-                <strong>Flipkart Logistics (South Zone):</strong> Demand velocity running 18% above regional baseline. 
-                Transfer approved for <strong>120 units</strong> of <em>Sports & Fitness</em> from Central warehouse.
+        <div style="background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 12px; padding: 16px 20px;">
+            <div style="font-weight: 800; color: #34D399; font-size: 13px; text-transform: uppercase;">✅ Cross-Dock Transfer Approved</div>
+            <div style="font-size: 13.5px; color: #A7F3D0; margin-top: 6px; line-height: 1.5;">
+                <strong style="color: #FFFFFF;">Flipkart Logistics (South Zone):</strong> Demand velocity running 18% above regional baseline. 
+                Transfer approved for <strong style="color: #FFFFFF;">120 units</strong> of <em>Sports & Fitness</em> from Central warehouse.
             </div>
         </div>
         """, unsafe_allow_html=True)
@@ -1011,9 +1018,9 @@ with tab5:
             risk_msg = "Warehouse stock satisfies demand plus safety buffer."
             
         st.markdown(f"""
-        <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 10px; padding: 12px 16px;">
+        <div style="background: #151D2E; border: 1px solid #233044; border-radius: 10px; padding: 12px 16px;">
             <span class="{risk_badge}">{risk_status}</span>
-            <div style="font-size: 12.5px; color: #475569; margin-top: 6px;">{risk_msg}</div>
+            <div style="font-size: 12.5px; color: #94A3B8; margin-top: 6px;">{risk_msg}</div>
         </div>
         """, unsafe_allow_html=True)
         
