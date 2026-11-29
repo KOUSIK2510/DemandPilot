@@ -1,0 +1,26 @@
+DemandPilot – Stage 4 Stock Suggestion Results
+======================================================================
+1. KAGGLE DATASET (Monthly Category×Zone)
+Validation buffer window: Jan 2023 → Jun 2024
+Test evaluation period  : Jul 2025 → Dec 2025 (240 monthly groups)
+HGB Buffer: 14.8% | Naive Buffer: 44.8%
+
+Method                     Stockout rate  Lost sales %   Excess %
+-----------------------------------------------------------------
+HGB + 80th-pct buffer              13.3%          0.6%      16.3%
+Naive (3-period avg)               10.4%          1.9%      47.5%
+
+======================================================================
+2. UCI ONLINE RETAIL II (Weekly per Product for Top 20 Products)
+Validation buffer window: 12 weeks before test
+Test evaluation period  : Last 4 weeks (80 product-week samples)
+HGB Buffer: 66.1% | Naive Buffer: 143.7%
+
+Method                     Stockout rate  Lost sales %   Excess %
+-----------------------------------------------------------------
+HGB + 80th-pct buffer              12.5%         65.2%      46.1%
+Naive (3-period avg)                6.2%         63.6%      64.3%
+
+Stock formula: stock = forecast × (1 + buffer)
+Buffer: 80th percentile of % under-forecasts on validation window.
+Simulated on public data.

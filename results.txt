@@ -1,0 +1,23 @@
+DemandPilot – Stage 2 Demand Forecast Results
+======================================================================
+1. KAGGLE DATASET (Indian E-commerce Pricing & Revenue Growth)
+Train: 2023-01-01 → 2025-06-30   Test: 2025-07-01 → 2025-12-31 (5,100 rows)
+Model                               MAE     RMSE      R²    %ΔvsNaive
+----------------------------------------------------------------------
+Naive baseline                    16.32    21.00  -0.001 +       0.0%
+Segment baseline                  14.42    18.43   0.229 +      11.7%
+Ridge                             13.23    16.70   0.367 +      18.9%
+HistGradientBoosting              12.97    16.34   0.394 +      20.5%
+
+======================================================================
+2. UCI ONLINE RETAIL II (Top 20 Products Weekly Volume)
+Train: Dec 2009 → Nov 2011 (102 weeks)   Test: Last 4 weeks (80 product-week rows)
+Model                               MAE     RMSE      R²    %ΔvsNaive
+----------------------------------------------------------------------
+Naive baseline                  1453.53  9023.15  -0.013 +       0.0%
+4-week MA baseline              1270.15  9063.23  -0.022 +      12.6%
+Ridge                           1408.46  9068.59  -0.024 +       3.1%
+HistGradientBoosting            1442.51  9078.34  -0.026 +       0.8%
+
+Note: Results simulated on public data. Kaggle dataset appears synthetic; UCI is UK wholesale.
+Strict time-ordered split; no future information or target leakage used in features.

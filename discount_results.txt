@@ -1,0 +1,22 @@
+DemandPilot – Stage 3 Discount Simulation
+============================================================
+Discount grid : 12.5% → 65.0% (step 2.5 pp)
+Avg discount in train data : 38.16%
+
+Sales event: Normal
+  Optimal discount : 25.0%
+  Revenue index    : 17.6720
+  Current avg disc : 35.86%  (rev index ≈ 17.3019)
+  Predicted change : +2.1%
+
+Sales event: Festival
+  Optimal discount : 22.5%
+  Revenue index    : 27.9676
+  Current avg disc : 44.94%  (rev index ≈ 26.4459)
+  Predicted change : +5.8%
+
+CAVEATS:
+  • Shows associations in historical data, NOT proven cause-and-effect.
+  • Optimises revenue index (units × price factor), NOT profit.
+  • No cost data is available; this cannot account for margins.
+  • Results are simulated on public (likely synthetic) Kaggle data.
